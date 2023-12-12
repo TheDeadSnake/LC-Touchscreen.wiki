@@ -11,7 +11,7 @@ If you installed the plugin yourself, make sure the plugin folder is called "The
 If you followed either step above and it still does not work, start the modded version of the game and look at the console. When the plugin starts up and it could not find the image it will print a warning to console:
 ```
 [Info   :   BepInEx] Loading [TouchScreen 1.0.#]
-[Warning:TouchScreen]  > Unable to locate hover icon at path: <Path>\Thunderstore Mod Manager\DataFolder\LethalCompany\profiles\<Profile>\BepInEx\plugins\TheDeadSnake-Touchscreen\<IconFile>
+[Warning:TouchScreen]  > Unable to locate hover icon at path: <Path>\BepInEx\plugins\TheDeadSnake-Touchscreen\<IconFile>
 [Info   :TouchScreen] Enabled TouchScreen
 ```
 Make sure the path matches the location of where your icon image is located. 
